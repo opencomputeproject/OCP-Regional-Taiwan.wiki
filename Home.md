@@ -1,4 +1,4 @@
-![Taiwan Regional Community logo](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/97e15853df603545043561464a70c69904b3f7e0.png =125x)
+<img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/97e15853df603545043561464a70c69904b3f7e0.png" width="125" alt="Taiwan Regional Community logo" />
 
 # Welcome to the OCP Taiwan workstream WIKI!
 
